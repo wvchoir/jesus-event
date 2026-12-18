@@ -88,7 +88,7 @@ https://github.com 에서 계정을 만듭니다. 기관용 계정을 쓰면 좋
 예) 주소가 `https://wvchoir.github.io/jesus-event/` 라면 → `https://wvchoir.github.io/jesus-event/images/og-share.jpg`
 
 - 반드시 `https://` 로 시작하는 전체 주소여야 합니다. `images/…` 처럼 짧게 쓰면 카카오톡에 이미지가 나오지 않습니다.
-- `images/og-share.jpg` 는 공유용 이미지(1200×630)입니다. 포스터 원본을 자르거나 바꾸지 않고, 비율 그대로 가운데 배치해서 카카오톡에서 잘리지 않게 만든 것입니다. 포스터 파일을 그대로 쓰고 싶으면 `og-share.jpg` 를 `poster.jpg` 로 바꾸세요.
+- `images/og-share.jpg` 는 카카오톡 등 공유 미리보기용 400×400 이미지입니다. 다른 이미지로 바꾸려면 같은 이름으로 덮어쓰고, `index.html` 의 `og:image:width/height` 를 실제 크기에 맞춰 주세요.
 - 카카오톡은 한 번 보여 준 미리보기를 기억(캐시)합니다. 주소를 고친 뒤에도 예전 모습이 나오면 카카오 개발자 사이트의 **공유 디버거**에 사이트 주소를 넣고 "초기화"를 눌러 주세요.
 
 ### 마지막 점검
