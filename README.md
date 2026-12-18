@@ -68,7 +68,7 @@ https://github.com 에서 계정을 만듭니다. 기관용 계정을 쓰면 좋
 2. Build and deployment → Source: **Deploy from a branch**
 3. Branch: **main** / 폴더 **/ (root)** 선택 → **Save**
 4. 1~2분 뒤 같은 화면 위에 주소가 나타납니다.
-   `https://계정이름.github.io/jesus-event/`
+   `https://wvchoir.github.io/jesus-event/`
 
 ### 5. 구글폼·영상 주소 바꾸기 (필요할 때만)
 구글폼과 유튜브 영상은 이미 연결되어 있습니다. 바꿀 일이 있으면:
@@ -78,12 +78,12 @@ https://github.com 에서 계정을 만듭니다. 기관용 계정을 쓰면 좋
 
 ### 6. 공유 미리보기(카카오톡 등) 설정 — 배포 후 꼭 하세요
 `index.html` 맨 위(`<head>` 안)에 **★ 공유 미리보기 설정 ★** 주석이 달린 블록이 있습니다.
-거기서 아래 **3줄**의 `https://계정이름.github.io/저장소이름/` 부분만 실제 주소로 바꾸면 됩니다.
+거기서 아래 **3줄**의 `https://wvchoir.github.io/jesus-event/` 부분만 실제 주소로 바꾸면 됩니다.
 
 ```html
-<meta property="og:url"   content="https://계정이름.github.io/저장소이름/">
-<meta property="og:image" content="https://계정이름.github.io/저장소이름/images/og-share.jpg">
-<meta name="twitter:image" content="https://계정이름.github.io/저장소이름/images/og-share.jpg">
+<meta property="og:url"   content="https://wvchoir.github.io/jesus-event/">
+<meta property="og:image" content="https://wvchoir.github.io/jesus-event/images/og-share.jpg">
+<meta name="twitter:image" content="https://wvchoir.github.io/jesus-event/images/og-share.jpg">
 ```
 예) 주소가 `https://wvchoir.github.io/jesus-event/` 라면 → `https://wvchoir.github.io/jesus-event/images/og-share.jpg`
 
