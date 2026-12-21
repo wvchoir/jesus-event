@@ -228,7 +228,6 @@ h3 { font-family: var(--serif); font-weight: 700; }
 }
 .prose p { font-family: var(--serif); font-size: 1.08rem; line-height: 2.05; color: var(--ivory); text-align: left; word-break: keep-all; }
 .prose p + p { margin-top: 1.6em; }
-.prose p:first-child::first-letter { color: var(--gold-soft); }
 
 /* ---------- 영상: 사랑의 이야기 (Shorts 9:16) ---------- */
 .section--video {
@@ -486,3 +485,7 @@ h3 { font-family: var(--serif); font-weight: 700; }
   .profiles--duo2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 66%; margin-inline: auto; }
   .subhead-sm { margin: 28px 0 14px; }
 }
+
+/* 예매 매수 안내 문구 */
+.hero__note { margin-top: 8px; color: var(--ivory-dim); font-size: .95rem; letter-spacing: .02em; }
+.benefit__note { margin-top: 14px; text-align: center; color: var(--ivory-dim); font-size: 1rem; }
