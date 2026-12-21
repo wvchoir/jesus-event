@@ -472,3 +472,17 @@ h3 { font-family: var(--serif); font-weight: 700; }
 }
 
 @media (max-width: 767px) { .profiles--duo { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 66%; margin-inline: auto; } }
+
+/* ---------- 작곡가 및 제작진 소개: 그룹 구성 ---------- */
+.profiles--solo { grid-template-columns: minmax(0, 220px); }
+.profiles--duo2 { grid-template-columns: repeat(2, minmax(0, 220px)); }
+.subhead-sm {
+  margin: 36px 0 18px; text-align: center; font-family: var(--serif); font-size: 1.05rem; font-weight: 700; letter-spacing: .12em; color: var(--gold-soft);
+}
+.subhead-sm::before { content: "· "; color: var(--gold); }
+.subhead-sm::after { content: " ·"; color: var(--gold); }
+@media (max-width: 767px) {
+  .profiles--solo { grid-template-columns: minmax(0, 44%); }
+  .profiles--duo2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 66%; margin-inline: auto; }
+  .subhead-sm { margin: 28px 0 14px; }
+}
