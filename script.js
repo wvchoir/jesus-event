@@ -11,8 +11,8 @@ const CONFIG = {
   posterPath: "images/poster.jpg",
 
   // 유튜브 영상 (Shorts, 세로 9:16)
-  videoId: "H0IuIyfjjfI",
-  videoWatchUrl: "https://youtube.com/shorts/H0IuIyfjjfI?feature=share", // 재생이 안 될 때 이동할 원본 주소
+  videoId: "iAytY9vSdFY",
+  videoWatchUrl: "https://youtube.com/shorts/iAytY9vSdFY?feature=share", // 재생이 안 될 때 이동할 원본 주소
 
   // 응모 기간 (한국 시간 KST, +09:00 고정 — 방문자의 기기 시간대와 관계없이 한국 시간 기준)
   // ※ 화면에 보이는 날짜 문구(2026.12.22 ~ 12.29 등)는 index.html 에서 따로 수정합니다.
